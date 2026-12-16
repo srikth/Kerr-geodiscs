@@ -102,6 +102,4 @@ README.md
 - B. Carter, *Global Structure of the Kerr Family of Gravitational Fields*, Phys. Rev. 174, 1559 (1968).
 - S. Chandrasekhar, *The Mathematical Theory of Black Holes* (Oxford University Press, 1983).
 
-## License
 
-MIT
